@@ -224,4 +224,114 @@ body {
   background-color: #5a6268;
 }
 
-/*End Table Password Css */
+.home h2 {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  align-items: center;    
+  
+  text-align: center;
+}
+
+.home-image {
+  width: 100%;
+  max-width: 500px;
+  height: 100%;
+}
+.go-button {
+  margin-top: 20px;
+  padding: 12px 24px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  align-self: flex-start;
+    gap: 50px;
+
+}
+.go-button a {
+  text-decoration: none;
+  color: white;
+}
+.About-image {
+  width: 100vw;     
+  height: 50vh;
+  border-radius: 10px;
+  box-shadow:  4px 12px rgba(0,0,0,0.1);
+}
+.go-button2 {
+  margin-top: 20px;
+  padding: 12px 24px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  gap: 50px;
+}
+.go-button2 a {
+  text-decoration: none;
+  color: white;
+}
+.button-wrapper {
+  display: flex;
+  gap: 1000px; 
+  margin-top: 20px;
+}
+.left {
+  flex: 1;
+  background-color: #0b2a4a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.right {
+  flex: 1;
+  background-color: #0b2a4a;
+  color: white;
+  padding: 60px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.right h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.right p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.trial-btn {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 15px 25px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  border-radius: 5px;
+}
+
+.compare-link {
+  color: #fff;
+  text-decoration: underline;
+  font-size: 14px;
+}
+.container {
+  display: flex;
+  height: 100vh;
+   margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+

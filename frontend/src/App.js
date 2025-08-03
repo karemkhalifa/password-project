@@ -7,6 +7,7 @@ import Home from "./roles/user/Home";
 import AdminDashboard from "./roles/admin/Admin";
 import ProtectedRoute from "./Components/ProtectedRoute";
 
+
 export default function App() {
   return (
     <div>
@@ -24,6 +25,7 @@ export default function App() {
         <Route path="/register" element={<SignUp />}></Route>
         <Route path="/login" element={<Login />}></Route>
         <Route path="/About" element={<About />}></Route>
+        <Route path="/Home" element={<Home />}></Route>
       </Routes>
     </div>
   );

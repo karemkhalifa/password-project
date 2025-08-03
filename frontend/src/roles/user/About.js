@@ -1,19 +1,28 @@
 import Header from "../../Components/Header";
-export default function About() {
+import React, { useEffect, useState } from 'react';
+import AboutImage from '../../assets/22.jpg'; 
+function About() {
+  
+
   return (
-    <div>
-      <Header />
-      <div
-        style={{
-          display: "flex",
-          alignItems: "center",
-          justifyContent: "center",
-          fontWeight: "bold",
-          height: "100vh",
-        }}
-      >
-        Hello to About
-      </div>
+    
+    <div className="About">
+     <Header />
+      
+      <img src={AboutImage} alt="About visual" className="About-image" />
+      <div className="button-wrapper">
+      <button className="go-button">
+  <a href="/Home">Go to Home</a>
+</button>
+       
+
+      <button className="go-button2">
+  <a href="/password">Go to Password Management</a>
+</button>
+</div>
+      
     </div>
   );
 }
+
+export default About;

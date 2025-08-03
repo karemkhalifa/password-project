@@ -183,6 +183,16 @@ export default function Home() {
           </tbody>
         </table>
       </div>
+      <div className="button-wrapper">
+      <button className="go-button">
+  <a href="/Home">Go to Home</a>
+</button>
+       
+
+      <button className="go-button2">
+  <a href="/About">Go to About</a>
+</button>
+</div>
     </div>
   );
 }
